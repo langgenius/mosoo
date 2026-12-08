@@ -66,6 +66,7 @@ const sharedTestLintRules = {
   "typescript/no-unnecessary-type-parameters": "off",
   "typescript/no-unsafe-argument": "off",
   "typescript/no-unsafe-assignment": "off",
+  "typescript/no-unsafe-enum-assignment": "off",
   "typescript/no-unsafe-call": "off",
   "typescript/no-unsafe-member-access": "off",
   "typescript/no-unsafe-return": "off",
@@ -170,6 +171,8 @@ const sharedLintRules = {
   "typescript/no-unsafe-assignment": "off",
   "typescript/no-unsafe-call": "off",
   "typescript/no-unsafe-enum-comparison": "off",
+  // New in Vite+ 1.5.x; keep pre-upgrade lint scope for AG-UI test fixtures.
+  "typescript/no-unsafe-enum-assignment": "off",
   "typescript/no-unsafe-member-access": "off",
   "typescript/no-unsafe-return": "off",
   "typescript/no-unsafe-type-assertion": "off",
