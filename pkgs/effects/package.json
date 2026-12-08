@@ -10,6 +10,6 @@
   },
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vite-plus": "1.5.1"
+    "vite-plus": "1.9.0"
   }
 }
