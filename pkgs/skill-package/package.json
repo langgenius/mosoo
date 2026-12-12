@@ -10,11 +10,11 @@
     "tc": "vp exec tsc --noEmit"
   },
   "dependencies": {
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vite-plus": "1.5.1"
+    "vite-plus": "1.10.0"
   }
 }
