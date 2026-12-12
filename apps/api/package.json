@@ -24,21 +24,21 @@
     "@mosoo/runtime-events": "workspace:*",
     "@mosoo/session-policy": "workspace:*",
     "@mosoo/skill-package": "workspace:*",
-    "@orpc/server": "^1.15.0",
+    "@orpc/server": "^1.17.3",
     "arktype": "^2.2.0",
     "aws4fetch": "^1.0.20",
-    "better-auth": "1.7.18",
-    "cloudflare": "7.0.0",
-    "drizzle-orm": "^0.45.2",
-    "fflate": "^0.8.3",
-    "graphql": "^17.0.2",
+    "better-auth": "1.7.30",
+    "cloudflare": "7.5.0",
+    "drizzle-orm": "^0.45.4",
+    "fflate": "^0.8.4",
+    "graphql": "^17.1.0",
     "graphql-yoga": "^5.21.3",
     "hono": "^4.12.32"
   },
   "devDependencies": {
-    "@types/node": "^25.8.0",
+    "@types/node": "^26.6.11",
     "typescript": "^6.0.3",
-    "vite-plus": "1.5.1",
-    "wrangler": "^4.123.0"
+    "vite-plus": "1.10.0",
+    "wrangler": "^4.172.1"
   }
 }
